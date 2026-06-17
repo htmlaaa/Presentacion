@@ -1,0 +1,29 @@
+# Código del juego — vive aparte en htmlaaa/Kausarina.git (este repo es solo la presentación)
+A_Game_Kaosuarina/
+
+# Ejecutable (pesado, no se sube)
+*.jar
+
+# Base de datos de partidas
+*.db
+
+# Artefactos de compilación
+**/build/
+**/.gradle/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporales
+*.tmp
+*.bak
+*.swp
+*~
